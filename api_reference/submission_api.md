@@ -1,10 +1,10 @@
-[← Back to Overview](overview.md)
+[← Back to Overview](overview)
 
 # Submission API
 
 Endpoints for creating new software records and updating existing ones.
 Creating is fully public; updating requires the bearer token described in
-[Overview](overview.md#authentication).
+[Overview](overview#authentication).
 
 ## Contents
 

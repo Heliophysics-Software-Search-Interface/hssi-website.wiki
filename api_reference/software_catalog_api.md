@@ -1,10 +1,10 @@
-[← Back to Overview](overview.md)
+[← Back to Overview](overview)
 
 # Software Catalog API
 
 Read-only endpoints for listing, fetching, and searching publicly visible
 software records. All four endpoints below are fully public — no
-authentication required. See [Overview](overview.md) for the camelCase and
+authentication required. See [Overview](overview) for the camelCase and
 "visible software only" conventions that apply throughout.
 
 ## Contents
@@ -90,7 +90,7 @@ curl "https://hssi.hsdcloud.org/api/list/software/?view=jsonld"
 ## `GET /api/view/software/{id}/`
 
 Fetch a single record. `{id}` is either the record's UUID or its slug (not
-its display name — see [Overview](overview.md)).
+its display name — see [Overview](overview)).
 
 Default response (no `?view=`) is the **user-friendly view**: related
 objects (authors, publisher, license, etc.) are resolved into flat nested

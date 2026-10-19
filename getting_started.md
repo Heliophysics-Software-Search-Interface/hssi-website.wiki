@@ -1,4 +1,4 @@
-[← Back to Home](Home.md)
+[← Back to Home](Home)
 
 # Getting Started
 
@@ -52,7 +52,7 @@ These become your Django admin login (see [Log In](#log-in) below).
 |---|---|
 | `GMAIL_EMAIL`, `GMAIL_APP_PASSWORD` | Outgoing email (submission confirmation / edit-link emails) via Gmail SMTP. Without these, the app still runs — emails just won't send. |
 | `GA_MEASUREMENT_ID` | Google Analytics 4. Only renders when `DEBUG` is `False`, so it has no effect on local development either way. |
-| `HSSI_UPDATE_TOKEN` | The bearer token required by `PATCH /api/data/software/{id}/` (see [Submission API](api_reference/submission_api.md)). Set this if you want to exercise that endpoint; if it's unset, every PATCH request is rejected. |
+| `HSSI_UPDATE_TOKEN` | The bearer token required by `PATCH /api/data/software/{id}/` (see [Submission API](api_reference/submission_api)). Set this if you want to exercise that endpoint; if it's unset, every PATCH request is rejected. |
 
 ## Build the Frontend
 
@@ -104,7 +104,7 @@ Visit `http://localhost/admin/` and log in with the `SUPERUSER_NAME` /
 **The catalog starts completely empty.** There's no seed-data import that
 runs automatically — populating the controlled vocabulary (operating
 systems, programming languages, instruments, etc.) and any software
-records is a manual admin action. See [Code Reference → Admin & Curation](code_reference/admin_and_curation.md); 
+records is a manual admin action. See [Code Reference → Admin & Curation](code_reference/admin_and_curation); 
 for now, expect an empty site immediately after first launch, not a bug.
 
 ## Run the Tests

@@ -1,4 +1,4 @@
-[← Back to Documentation Home](../Home.md)
+[← Back to Documentation Home](../Home)
 
 # API Reference
 
@@ -20,13 +20,13 @@ rooted directly at the domain.
 
 ## Sections
 
-- [Software Catalog API](software_catalog_api.md) — read-only endpoints for
+- [Software Catalog API](software_catalog_api) — read-only endpoints for
   listing and searching software records.
-- [Submission API](submission_api.md) — creating new software submissions
+- [Submission API](submission_api) — creating new software submissions
   and updating existing ones.
-- [Utility Endpoints](utility_endpoints.md) — citation formatting, masked
+- [Utility Endpoints](utility_endpoints) — citation formatting, masked
   email lookup, and repo metadata extraction.
-- [Internal Endpoints](internal_endpoints.md) — model-introspection
+- [Internal Endpoints](internal_endpoints) — model-introspection
   endpoints that provide data for frontend. (unstable - may change frequently)
 
 ## Conventions
@@ -47,8 +47,8 @@ decamelize incoming request bodies before validating them. So:
   keys, not query params.
 
 The handful of plain Django endpoints documented under
-[Utility Endpoints](utility_endpoints.md) and
-[Internal Endpoints](internal_endpoints.md) (`/api/citation/`,
+[Utility Endpoints](utility_endpoints) and
+[Internal Endpoints](internal_endpoints) (`/api/citation/`,
 `/api/masked_emails/...`, `/api/describe*`, `/api/models/...`, legacy
 `/api/submit`) are **not** run through the camelCase renderer — their JSON
 uses whatever key names are shown in their examples, as-is.
